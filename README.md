@@ -1,6 +1,6 @@
 <!-- 01. FULL-WIDTH CUSTOM ANIMATED HERO -->
 <p align="center">
-  <a href="https://github.com/sureshraiiskcon-design">
+  <a href="https://github.com/shamithrais">
     <img src="assets/hero.svg" alt="Shamith Rai S — Student Developer, AI Systems and Full-Stack Web Builder" width="100%" />
   </a>
 </p>
@@ -9,24 +9,24 @@
 <table align="center" width="100%" border="0">
   <tr>
     <td align="center" valign="middle" width="36%">
-      <a href="https://github.com/sureshraiiskcon-design">
+      <a href="https://github.com/shamithrais">
         <img src="assets/profile-frame.svg" width="290" alt="Shamith Rai S Avatar" />
       </a>
     </td>
     <td align="left" valign="middle" width="64%">
       <h3>Hey, I'm Shamith Rai 👋</h3>
-      <a href="https://github.com/sureshraiiskcon-design">
+      <a href="https://github.com/shamithrais">
         <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3200&pause=900&color=55E6C1&background=00000000&vCenter=true&width=480&height=42&lines=Student+Developer+(Class+10+ICSE);AI+Systems+%26+Agent+Builder;Full-Stack+%26+Motion+Web+Developer;Independent+Builder+%40+Blackman.in;Turning+Ambitious+Ideas+Into+Software" alt="Typing Animation" />
       </a>
       <p>
         I'm a <b>Class 10 ICSE student</b> from <b>Bengaluru, India</b> who learns by building real software — from document-intelligence health tools and autonomous AI workflows to motion-rich web experiences.
       </p>
       <p>
-        <a href="https://github.com/sureshraiiskcon-design">
-          <img src="https://komarev.com/ghpvc/?username=sureshraiiskcon-design&label=PROFILE%20VIEWS&color=55E6C1&labelColor=0D1220&style=for-the-badge" alt="Profile Views" />
+        <a href="https://github.com/shamithrais">
+          <img src="https://komarev.com/ghpvc/?username=shamithrais&label=PROFILE%20VIEWS&color=55E6C1&labelColor=0D1220&style=for-the-badge" alt="Profile Views" />
         </a>
-        <a href="https://github.com/sureshraiiskcon-design?tab=followers">
-          <img src="https://img.shields.io/github/followers/sureshraiiskcon-design?label=FOLLOWERS&style=for-the-badge&logo=github&color=8B7CFF&labelColor=0D1220" alt="GitHub Followers" />
+        <a href="https://github.com/shamithrais?tab=followers">
+          <img src="https://img.shields.io/github/followers/shamithrais?label=FOLLOWERS&style=for-the-badge&logo=github&color=8B7CFF&labelColor=0D1220" alt="GitHub Followers" />
         </a>
       </p>
       <p>
@@ -36,7 +36,7 @@
         <a href="https://lablensdsh.vercel.app/">
           <img src="https://img.shields.io/badge/LabLens-Live%20App-0D1220?style=for-the-badge&logo=fastapi&logoColor=55E6C1" alt="LabLens Live" />
         </a>
-        <a href="https://github.com/sureshraiiskcon-design?tab=repositories">
+        <a href="https://github.com/shamithrais?tab=repositories">
           <img src="https://img.shields.io/badge/GitHub-Repositories-111827?style=for-the-badge&logo=github&logoColor=F5F7FA" alt="GitHub Repositories" />
         </a>
       </p>
@@ -63,7 +63,7 @@ I treat software engineering as a craft rather than just a school hobby. I enjoy
 
 | Focus | Project | What I'm Working On |
 | :--- | :--- | :--- |
-| 🧬 **Health Tech** | **[LabLens](https://github.com/sureshraiiskcon-design/LabLens)** | Plain-language lab report analysis with verified OCR, PDF parsing & SHA-256 checks |
+| 🧬 **Health Tech** | **[LabLens](https://github.com/shamithrais/LabLens)** | Plain-language lab report analysis with verified OCR, PDF parsing & SHA-256 checks |
 | 🤖 **AI Agents** | **JARVIS** *(Private)* | Action-oriented personal assistant with tool execution, autonomy modes & consent guards |
 | 🎨 **Design Systems** | **UI-Atlas** | Curating and indexing frontend UI components, variants & motion patterns |
 | 🖤 **Web Studio** | **[Blackman](https://blackman.in)** | Client web experiences, motion UI & automated AI content pipelines |
@@ -124,11 +124,11 @@ I treat software engineering as a craft rather than just a school hobby. I enjoy
 <table align="center" width="100%" border="0">
   <tr>
     <td align="center" valign="top" width="50%">
-      <a href="https://github.com/sureshraiiskcon-design/LabLens">
+      <a href="https://github.com/shamithrais/LabLens">
         <img src="assets/project-lablens.svg" alt="LabLens — Health Report Intelligence" width="100%" />
       </a>
       <p align="left">
-        <b><a href="https://github.com/sureshraiiskcon-design/LabLens">LabLens</a></b> · <a href="https://lablensdsh.vercel.app/">Live Demo ↗</a><br/>
+        <b><a href="https://github.com/shamithrais/LabLens">LabLens</a></b> · <a href="https://lablensdsh.vercel.app/">Live Demo ↗</a><br/>
         <i>Built to make confusing routine health checkup reports understandable for ordinary people (informational clarity, not medical diagnosis).</i><br/>
         <b>Stack:</b> Python, FastAPI, SQLite, PyMuPDF, PaddleOCR, React, TypeScript, GSAP, Lenis.<br/>
         <b>Engineering:</b> Digital PDF &amp; scanned image OCR, SHA-256 file fingerprinting, measurement verification &amp; freshness checks.
@@ -159,7 +159,7 @@ I treat software engineering as a craft rather than just a school hobby. I enjoy
         <img src="assets/project-blackman.svg" alt="Blackman — Web Studio and Automation" width="100%" />
       </a>
       <p align="left">
-        <b><a href="https://blackman.in">Blackman.in</a></b> · <a href="https://github.com/sureshraiiskcon-design/blackman-antigravity">Automation Repo ↗</a><br/>
+        <b><a href="https://blackman.in">Blackman.in</a></b> · <a href="https://github.com/shamithrais/blackman-antigravity">Automation Repo ↗</a><br/>
         <i>My web-development venture focused on delivering custom, motion-rich websites and digital systems at affordable pricing.</i><br/>
         <b>Includes:</b> Client web engineering, UI/UX &amp; GSAP/3D motion, outreach, plus the open-source Python/Gemini/Edge-TTS/MoviePy AI Reel pipeline.
       </p>
@@ -179,10 +179,10 @@ I treat software engineering as a craft rather than just a school hobby. I enjoy
 | **Kash v3** | Single-file crypto & forex live chart engine with deterministic indicators & Gemini vision | HTML, JS, Binance/Yahoo/ECB | - |
 | **Rameshwaram Cafe** | Interactive cafe web experience with 3D scenes & smooth scroll | TypeScript, React, Three.js, GSAP, Lenis | - |
 | **Cult.fit Concept** | Fitness web experience built with React Three Fiber & Tailwind | TypeScript, R3F, Three.js, Motion | - |
-| **Vrushabh Kalashaala** | Deployed web application with smooth motion & routing | JavaScript, React, Vite, Motion | [Repo ↗](https://github.com/sureshraiiskcon-design/vrushabh) |
-| **KCET Predictor** | Student rank & college cutoff explorer | HTML, CSS, JavaScript, Python | [Repo ↗](https://github.com/sureshraiiskcon-design/kcet-predictor) |
-| **Sheru Bhai** | 3D browser game with a six-mission story, checkpoints and replays | JavaScript, Three.js | [Repo ↗](https://github.com/sureshraiiskcon-design/sheru-bhai-game) |
-| **Instagram Reel Engine** | Automated reel generation and publishing pipeline | Python, Gemini, Buffer API | [Repo ↗](https://github.com/sureshraiiskcon-design/instagram-reel-engine) |
+| **Vrushabh Kalashaala** | Deployed web application with smooth motion & routing | JavaScript, React, Vite, Motion | [Repo ↗](https://github.com/shamithrais/vrushabh) |
+| **KCET Predictor** | Student rank & college cutoff explorer | HTML, CSS, JavaScript, Python | [Repo ↗](https://github.com/shamithrais/kcet-predictor) |
+| **Sheru Bhai** | 3D browser game with a six-mission story, checkpoints and replays | JavaScript, Three.js | [Repo ↗](https://github.com/shamithrais/sheru-bhai-game) |
+| **Instagram Reel Engine** | Automated reel generation and publishing pipeline | Python, Gemini, Buffer API | [Repo ↗](https://github.com/shamithrais/instagram-reel-engine) |
 | **Safety Guardian Talos** | Android safety application powered by Gemini AI | Kotlin, Android, Gemini API | - |
 
 > I've also designed concept builds including **InAmigos NGO**, **Ocean | Unveiled**, **IronPulse Fitness**, and a **boutique chocolate shop concept**.
@@ -203,24 +203,24 @@ I treat software engineering as a craft rather than just a school hobby. I enjoy
 ## `07 //` GitHub Statistics & Activity
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sureshraiiskcon-design&theme=github_dark" alt="GitHub Profile Summary and Contribution Graph" width="100%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=shamithrais&theme=github_dark" alt="GitHub Profile Summary and Contribution Graph" width="100%" />
 </p>
 
 <table align="center" width="100%" border="0">
   <tr>
     <td align="center" width="50%">
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sureshraiiskcon-design&theme=github_dark" alt="GitHub Stats" width="100%" />
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=shamithrais&theme=github_dark" alt="GitHub Stats" width="100%" />
     </td>
     <td align="center" width="50%">
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sureshraiiskcon-design&theme=github_dark" alt="Repositories Per Language" width="100%" />
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=shamithrais&theme=github_dark" alt="Repositories Per Language" width="100%" />
     </td>
   </tr>
   <tr>
     <td align="center" width="50%">
-      <img src="https://streak-stats.demolab.com?user=sureshraiiskcon-design&theme=tokyonight&hide_border=true&background=0D1220&ring=55E6C1&fire=8B7CFF&currStreakLabel=B5F6E8" alt="GitHub Streak Stats" width="100%" />
+      <img src="https://streak-stats.demolab.com?user=shamithrais&theme=tokyonight&hide_border=true&background=0D1220&ring=55E6C1&fire=8B7CFF&currStreakLabel=B5F6E8" alt="GitHub Streak Stats" width="100%" />
     </td>
     <td align="center" width="50%">
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=sureshraiiskcon-design&theme=github_dark&utcOffset=5.5" alt="Productive Time (IST)" width="100%" />
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=shamithrais&theme=github_dark&utcOffset=5.5" alt="Productive Time (IST)" width="100%" />
     </td>
   </tr>
 </table>
@@ -230,10 +230,10 @@ I treat software engineering as a craft rather than just a school hobby. I enjoy
 
 | Repository | Primary Language | Latest Push | Summary |
 | :--- | :--- | :--- | :--- |
-| **[instagram-reel-engine](https://github.com/sureshraiiskcon-design/instagram-reel-engine)** | `Python` | `2026-12-22` | Automated Instagram reel generation pipeline |
-| **[blackman-antigravity](https://github.com/sureshraiiskcon-design/blackman-antigravity)** | `Python` | `2026-12-22` | Blackman.in website, dashboard and content automation |
-| **[vrushabh](https://github.com/sureshraiiskcon-design/vrushabh)** | `JavaScript` | `2026-12-22` | Vrushabh Kalashaala web application |
-| **[sheru-bhai-game](https://github.com/sureshraiiskcon-design/sheru-bhai-game)** | `JavaScript` | `2026-12-22` | Sheru Bhai - 3D browser game with a 6-mission story |
+| **[instagram-reel-engine](https://github.com/shamithrais/instagram-reel-engine)** | `Python` | `2026-12-22` | Automated Instagram reel generation pipeline |
+| **[blackman-antigravity](https://github.com/shamithrais/blackman-antigravity)** | `Python` | `2026-12-22` | Blackman.in website, dashboard and content automation |
+| **[vrushabh](https://github.com/shamithrais/vrushabh)** | `JavaScript` | `2026-12-22` | Vrushabh Kalashaala web application |
+| **[sheru-bhai-game](https://github.com/shamithrais/sheru-bhai-game)** | `JavaScript` | `2026-12-22` | Sheru Bhai - 3D browser game with a 6-mission story |
 
 *Updated automatically via [`.github/workflows/update-build-pulse.yml`](.github/workflows/update-build-pulse.yml) using `GITHUB_TOKEN`.*
 <!-- BUILD_PULSE:END -->
@@ -249,7 +249,7 @@ I treat software engineering as a craft rather than just a school hobby. I enjoy
 
 <!-- 14. CUSTOM ANIMATED FOOTER -->
 <p align="center">
-  <a href="https://github.com/sureshraiiskcon-design">
+  <a href="https://github.com/shamithrais">
     <img src="assets/footer.svg" alt="Shamith Rai S — Bengaluru, India" width="100%" />
   </a>
 </p>

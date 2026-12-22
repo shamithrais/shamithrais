@@ -8,7 +8,7 @@ import re
 import urllib.request
 from pathlib import Path
 
-USERNAME = os.environ.get("GITHUB_REPOSITORY_OWNER", "sureshraiiskcon-design")
+USERNAME = os.environ.get("GITHUB_REPOSITORY_OWNER", "shamithrais")
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
 README_PATH = Path(__file__).resolve().parents[2] / "README.md"
 

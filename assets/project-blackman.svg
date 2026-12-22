@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340" width="100%" height="100%" role="img" aria-label="Blackman — Web Development Studio and Automation">
+  <defs>
+    <linearGradient id="bm-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#05070B"/>
+      <stop offset="60%" stop-color="#0B0E17"/>
+      <stop offset="100%" stop-color="#05070B"/>
+    </linearGradient>
+    <linearGradient id="bm-sheen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F5F7FA" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#F5F7FA" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#55E6C1" stop-opacity="0"/>
+      <animate attributeName="x1" values="-100%;120%" dur="5.5s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="0%;220%" dur="5.5s" repeatCount="indefinite"/>
+    </linearGradient>
+    <clipPath id="bm-clip">
+      <rect x="2" y="2" width="596" height="336" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#bm-clip)">
+    <rect width="600" height="340" fill="url(#bm-bg)"/>
+
+    <!-- Minimal cinematic studio grid lines -->
+    <line x1="340" y1="0" x2="340" y2="340" stroke="#1E293B" stroke-opacity="0.35" stroke-width="1"/>
+    <line x1="0" y1="292" x2="600" y2="292" stroke="#1E293B" stroke-opacity="0.35" stroke-width="1"/>
+
+    <!-- Badge -->
+    <g transform="translate(28, 26)">
+      <rect x="0" y="0" width="160" height="24" rx="12" fill="#0D1220" stroke="#F5F7FA" stroke-opacity="0.35"/>
+      <circle cx="14" cy="12" r="3.5" fill="#55E6C1">
+        <animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite"/>
+      </circle>
+      <text x="26" y="16" fill="#F5F7FA" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="600">WEB STUDIO · VENTURE</text>
+    </g>
+
+    <!-- Sleek Monolith Agency Preview (Right) -->
+    <g transform="translate(358, 52)">
+      <rect x="0" y="0" width="212" height="214" rx="12" fill="#0B0F1A" stroke="#273244" stroke-width="1.2"/>
+      <rect x="0" y="0" width="212" height="214" rx="12" fill="url(#bm-sheen)"/>
+
+      <!-- Monogram mark -->
+      <text x="22" y="42" fill="#F5F7FA" font-family="'Space Grotesk', sans-serif" font-size="16" font-weight="800" letter-spacing="2">BLACKMAN</text>
+      <line x1="22" y1="54" x2="190" y2="54" stroke="#1E293B" stroke-width="1"/>
+
+      <!-- Animated wave preview -->
+      <path d="M 22 108 Q 64 78 106 108 T 190 108" fill="none" stroke="#55E6C1" stroke-width="2">
+        <animate attributeName="d" values="M 22 108 Q 64 78 106 108 T 190 108; M 22 108 Q 64 134 106 108 T 190 108; M 22 108 Q 64 78 106 108 T 190 108" dur="5s" repeatCount="indefinite"/>
+      </path>
+      <path d="M 22 120 Q 64 146 106 120 T 190 120" fill="none" stroke="#8B7CFF" stroke-width="1.5" stroke-opacity="0.7">
+        <animate attributeName="d" values="M 22 120 Q 64 146 106 120 T 190 120; M 22 120 Q 64 92 106 120 T 190 120; M 22 120 Q 64 146 106 120 T 190 120" dur="5s" repeatCount="indefinite"/>
+      </path>
+
+      <!-- Studio stats/capabilities inside card -->
+      <rect x="22" y="154" width="168" height="20" rx="5" fill="#111827"/>
+      <text x="30" y="168" fill="#B5F6E8" font-family="'JetBrains Mono', monospace" font-size="9.5">CUSTOM WEB · MOTION UI</text>
+      <rect x="22" y="180" width="168" height="20" rx="5" fill="#111827"/>
+      <text x="30" y="194" fill="#9AA6B5" font-family="'JetBrains Mono', monospace" font-size="9.5">AI REEL ENGINE · PYTHON</text>
+    </g>
+
+    <!-- Title & Copy (Left) -->
+    <text x="28" y="96" fill="#F5F7FA" font-family="'Space Grotesk', 'Inter', system-ui, sans-serif" font-size="34" font-weight="800" letter-spacing="0.5">BLACKMAN</text>
+    <text x="28" y="122" fill="#B5F6E8" font-family="'Inter', system-ui, sans-serif" font-size="13.5" font-weight="600">Premium Web Studio &amp; Digital Craft</text>
+
+    <text x="28" y="156" fill="#9AA6B5" font-family="'Inter', system-ui, sans-serif" font-size="12.5">Building high-craft websites, custom motion</text>
+    <text x="28" y="174" fill="#9AA6B5" font-family="'Inter', system-ui, sans-serif" font-size="12.5">experiences &amp; automated content pipelines</text>
+    <text x="28" y="192" fill="#9AA6B5" font-family="'Inter', system-ui, sans-serif" font-size="12.5">for real businesses at accessible pricing.</text>
+
+    <!-- Stack Pills -->
+    <g transform="translate(28, 224)" font-family="'JetBrains Mono', monospace" font-size="10.5">
+      <rect x="0" y="0" width="90" height="24" rx="6" fill="#111827" stroke="#55E6C1" stroke-opacity="0.35"/>
+      <text x="10" y="16" fill="#F5F7FA">Full-Stack</text>
+
+      <rect x="98" y="0" width="76" height="24" rx="6" fill="#111827" stroke="#1E293B"/>
+      <text x="110" y="16" fill="#55E6C1">GSAP/3D</text>
+
+      <rect x="182" y="0" width="66" height="24" rx="6" fill="#111827" stroke="#1E293B"/>
+      <text x="193" y="16" fill="#9AA6B5">Python</text>
+
+      <rect x="0" y="32" width="112" height="24" rx="6" fill="#111827" stroke="#1E293B"/>
+      <text x="10" y="48" fill="#B5F6E8">Client Delivery</text>
+    </g>
+
+    <text x="28" y="318" fill="#55E6C1" font-family="'JetBrains Mono', monospace" font-size="11">blackman.in · blackman-antigravity ↗</text>
+  </g>
+
+  <rect x="2" y="2" width="596" height="336" rx="16" fill="none" stroke="#F5F7FA" stroke-opacity="0.22" stroke-width="1.5"/>
+</svg>

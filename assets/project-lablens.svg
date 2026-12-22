@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340" width="100%" height="100%" role="img" aria-label="LabLens — Verified Health Report Intelligence">
+  <defs>
+    <linearGradient id="ll-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080B12"/>
+      <stop offset="100%" stop-color="#0D1628"/>
+    </linearGradient>
+    <radialGradient id="ll-glow" cx="75%" cy="30%" r="55%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#080B12" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ll-scan" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#55E6C1" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="ll-clip">
+      <rect x="2" y="2" width="596" height="336" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#ll-clip)">
+    <rect width="600" height="340" fill="url(#ll-bg)"/>
+    <rect width="600" height="340" fill="url(#ll-glow)"/>
+
+    <!-- Header bar -->
+    <g transform="translate(28, 26)">
+      <rect x="0" y="0" width="144" height="24" rx="12" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.5" stroke-width="1"/>
+      <circle cx="14" cy="12" r="3.5" fill="#55E6C1">
+        <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite"/>
+      </circle>
+      <text x="26" y="16" fill="#B5F6E8" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="600">DOCUMENT INTELLIGENCE</text>
+    </g>
+
+    <!-- Stylized Lab Report Scanner Panel (Right) -->
+    <g transform="translate(342, 46)">
+      <rect x="0" y="0" width="228" height="214" rx="12" fill="#111827" fill-opacity="0.9" stroke="#1E293B" stroke-width="1.2"/>
+      <!-- Report header -->
+      <rect x="16" y="18" width="90" height="8" rx="4" fill="#38BDF8" fill-opacity="0.7"/>
+      <rect x="16" y="34" width="140" height="5" rx="2.5" fill="#334155"/>
+
+      <!-- Metric rows -->
+      <g transform="translate(16, 56)">
+        <rect x="0" y="0" width="196" height="30" rx="6" fill="#0D1220" stroke="#1E293B"/>
+        <rect x="10" y="10" width="64" height="5" rx="2.5" fill="#9AA6B5"/>
+        <rect x="10" y="19" width="40" height="4" rx="2" fill="#334155"/>
+        <rect x="142" y="9" width="42" height="12" rx="6" fill="#55E6C1" fill-opacity="0.2" stroke="#55E6C1" stroke-opacity="0.6"/>
+        <circle cx="152" cy="15" r="2.5" fill="#55E6C1"/>
+
+        <rect x="0" y="38" width="196" height="30" rx="6" fill="#0D1220" stroke="#1E293B"/>
+        <rect x="10" y="48" width="78" height="5" rx="2.5" fill="#9AA6B5"/>
+        <rect x="10" y="57" width="48" height="4" rx="2" fill="#334155"/>
+        <rect x="142" y="47" width="42" height="12" rx="6" fill="#38BDF8" fill-opacity="0.2" stroke="#38BDF8" stroke-opacity="0.6"/>
+        <circle cx="152" cy="53" r="2.5" fill="#38BDF8"/>
+
+        <rect x="0" y="76" width="196" height="30" rx="6" fill="#0D1220" stroke="#1E293B"/>
+        <rect x="10" y="86" width="58" height="5" rx="2.5" fill="#9AA6B5"/>
+        <rect x="10" y="95" width="44" height="4" rx="2" fill="#334155"/>
+        <rect x="142" y="85" width="42" height="12" rx="6" fill="#55E6C1" fill-opacity="0.2" stroke="#55E6C1" stroke-opacity="0.6"/>
+        <circle cx="152" cy="91" r="2.5" fill="#55E6C1"/>
+      </g>
+
+      <!-- SHA-256 Verified Footer -->
+      <rect x="16" y="176" width="196" height="24" rx="6" fill="#0F172A" stroke="#55E6C1" stroke-opacity="0.35"/>
+      <text x="26" y="192" fill="#55E6C1" font-family="'JetBrains Mono', monospace" font-size="9.5">SHA-256 VERIFIED · OCR + PDF</text>
+
+      <!-- Animated scanner beam -->
+      <rect x="4" y="10" width="220" height="28" fill="url(#ll-scan)">
+        <animate attributeName="y" values="10;174;10" dur="4.5s" repeatCount="indefinite"/>
+      </rect>
+      <line x1="4" y1="24" x2="224" y2="24" stroke="#55E6C1" stroke-width="1.4" stroke-opacity="0.8">
+        <animate attributeName="y1" values="24;188;24" dur="4.5s" repeatCount="indefinite"/>
+        <animate attributeName="y2" values="24;188;24" dur="4.5s" repeatCount="indefinite"/>
+      </line>
+    </g>
+
+    <!-- Project Title & Copy (Left) -->
+    <text x="28" y="96" fill="#F5F7FA" font-family="'Space Grotesk', 'Inter', system-ui, sans-serif" font-size="34" font-weight="800">LabLens</text>
+    <text x="28" y="122" fill="#38BDF8" font-family="'Inter', system-ui, sans-serif" font-size="13.5" font-weight="600">Plain-Language Health Report Analyzer</text>
+
+    <text x="28" y="156" fill="#9AA6B5" font-family="'Inter', system-ui, sans-serif" font-size="12.5">Transforms confusing digital PDFs &amp; scanned</text>
+    <text x="28" y="174" fill="#9AA6B5" font-family="'Inter', system-ui, sans-serif" font-size="12.5">lab reports into clear, verified insights with</text>
+    <text x="28" y="192" fill="#9AA6B5" font-family="'Inter', system-ui, sans-serif" font-size="12.5">SHA-256 fingerprinting &amp; freshness checks.</text>
+
+    <!-- Tech Stack Pills -->
+    <g transform="translate(28, 224)" font-family="'JetBrains Mono', monospace" font-size="10.5">
+      <rect x="0" y="0" width="66" height="24" rx="6" fill="#111827" stroke="#38BDF8" stroke-opacity="0.4"/>
+      <text x="12" y="16" fill="#F5F7FA">Python</text>
+
+      <rect x="74" y="0" width="72" height="24" rx="6" fill="#111827" stroke="#55E6C1" stroke-opacity="0.4"/>
+      <text x="85" y="16" fill="#55E6C1">FastAPI</text>
+
+      <rect x="154" y="0" width="90" height="24" rx="6" fill="#111827" stroke="#1E293B"/>
+      <text x="164" y="16" fill="#B5F6E8">PaddleOCR</text>
+
+      <rect x="0" y="32" width="76" height="24" rx="6" fill="#111827" stroke="#1E293B"/>
+      <text x="12" y="48" fill="#9AA6B5">PyMuPDF</text>
+
+      <rect x="84" y="32" width="66" height="24" rx="6" fill="#111827" stroke="#1E293B"/>
+      <text x="95" y="48" fill="#9AA6B5">SQLite</text>
+
+      <rect x="158" y="32" width="86" height="24" rx="6" fill="#111827" stroke="#1E293B"/>
+      <text x="168" y="48" fill="#38BDF8">React / TS</text>
+    </g>
+
+    <!-- Bottom link indicator -->
+    <text x="28" y="316" fill="#55E6C1" font-family="'JetBrains Mono', monospace" font-size="11">github.com/shamith201119-ship-it/LabLens ↗</text>
+  </g>
+
+  <rect x="2" y="2" width="596" height="336" rx="16" fill="none" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1.5"/>
+</svg>

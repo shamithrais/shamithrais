@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="100%" height="100%" role="img" aria-label="Additional Public Experiments and Builds">
+  <defs>
+    <linearGradient id="ap-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080B12"/>
+      <stop offset="50%" stop-color="#0D1220"/>
+      <stop offset="100%" stop-color="#080B12"/>
+    </linearGradient>
+    <clipPath id="ap-clip">
+      <rect x="2" y="2" width="1196" height="216" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#ap-clip)">
+    <rect width="1200" height="220" fill="url(#ap-bg)"/>
+
+    <!-- Header -->
+    <text x="32" y="36" fill="#F5F7FA" font-family="'Space Grotesk', 'Inter', system-ui, sans-serif" font-size="18" font-weight="700">Additional Public Builds &amp; Interactive Experiments</text>
+    <text x="32" y="56" fill="#9AA6B5" font-family="'Inter', system-ui, sans-serif" font-size="12.5">Selected repositories exploring 3D web, single-file market tools, Android AI, and client concepts</text>
+
+    <!-- 6 Mini Cards Row -->
+    <g transform="translate(32, 78)">
+      <!-- 1: Kash v3 -->
+      <rect x="0" y="0" width="178" height="114" rx="10" fill="#111827" stroke="#55E6C1" stroke-opacity="0.35"/>
+      <circle cx="16" cy="20" r="3.5" fill="#55E6C1">
+        <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite"/>
+      </circle>
+      <text x="28" y="24" fill="#F5F7FA" font-family="'Space Grotesk', sans-serif" font-size="14" font-weight="700">Kash v3</text>
+      <text x="14" y="48" fill="#9AA6B5" font-family="'Inter', sans-serif" font-size="11">Single-file crypto &amp;</text>
+      <text x="14" y="63" fill="#9AA6B5" font-family="'Inter', sans-serif" font-size="11">forex live chart engine</text>
+      <text x="14" y="96" fill="#55E6C1" font-family="'JetBrains Mono', monospace" font-size="10">HTML · JS · Binance</text>
+
+      <!-- 2: Rameshwaram Cafe -->
+      <rect x="192" y="0" width="178" height="114" rx="10" fill="#111827" stroke="#8B7CFF" stroke-opacity="0.35"/>
+      <circle cx="208" cy="20" r="3.5" fill="#8B7CFF"/>
+      <text x="220" y="24" fill="#F5F7FA" font-family="'Space Grotesk', sans-serif" font-size="14" font-weight="700">Rameshwaram</text>
+      <text x="206" y="48" fill="#9AA6B5" font-family="'Inter', sans-serif" font-size="11">Interactive cafe web</text>
+      <text x="206" y="63" fill="#9AA6B5" font-family="'Inter', sans-serif" font-size="11">with Three.js &amp; GSAP</text>
+      <text x="206" y="96" fill="#8B7CFF" font-family="'JetBrains Mono', monospace" font-size="10">TS · React · Three.js</text>
+
+      <!-- 3: Cult.fit -->
+      <rect x="384" y="0" width="178" height="114" rx="10" fill="#111827" stroke="#38BDF8" stroke-opacity="0.35"/>
+      <circle cx="400" cy="20" r="3.5" fill="#38BDF8"/>
+      <text x="412" y="24" fill="#F5F7FA" font-family="'Space Grotesk', sans-serif" font-size="14" font-weight="700">Cult.fit Concept</text>
+      <text x="398" y="48" fill="#9AA6B5" font-family="'Inter', sans-serif" font-size="11">3D fitness web build</text>
+      <text x="398" y="63" fill="#9AA6B5" font-family="'Inter', sans-serif" font-size="11">with R3F &amp; Motion</text>
+      <text x="398" y="96" fill="#38BDF8" font-family="'JetBrains Mono', monospace" font-size="10">TS · R3F · Tailwind</text>
+
+      <!-- 4: Vrushabh -->
+      <rect x="576" y="0" width="178" height="114" rx="10" fill="#111827" stroke="#55E6C1" stroke-opacity="0.35"/>
+      <circle cx="592" cy="20" r="3.5" fill="#55E6C1"/>
+      <text x="604" y="24" fill="#F5F7FA" font-family="'Space Grotesk', sans-serif" font-size="14" font-weight="700">Vrushabh</text>
+      <text x="590" y="48" fill="#9AA6B5" font-family="'Inter', sans-serif" font-size="11">Kalashaala web app</text>
+      <text x="590" y="63" fill="#9AA6B5" font-family="'Inter', sans-serif" font-size="11">deployed on Vercel</text>
+      <text x="590" y="96" fill="#55E6C1" font-family="'JetBrains Mono', monospace" font-size="10">React · Vite · Motion</text>
+
+      <!-- 5: KCET Predictor -->
+      <rect x="768" y="0" width="178" height="114" rx="10" fill="#111827" stroke="#8B7CFF" stroke-opacity="0.35"/>
+      <circle cx="784" cy="20" r="3.5" fill="#8B7CFF"/>
+      <text x="796" y="24" fill="#F5F7FA" font-family="'Space Grotesk', sans-serif" font-size="14" font-weight="700">KCET Predictor</text>
+      <text x="782" y="48" fill="#9AA6B5" font-family="'Inter', sans-serif" font-size="11">Rank &amp; college cutoff</text>
+      <text x="782" y="63" fill="#9AA6B5" font-family="'Inter', sans-serif" font-size="11">explorer for students</text>
+      <text x="782" y="96" fill="#8B7CFF" font-family="'JetBrains Mono', monospace" font-size="10">JS · Python · Data</text>
+
+      <!-- 6: Safety Guardian Talos -->
+      <rect x="960" y="0" width="176" height="114" rx="10" fill="#111827" stroke="#38BDF8" stroke-opacity="0.35"/>
+      <circle cx="976" cy="20" r="3.5" fill="#38BDF8"/>
+      <text x="988" y="24" fill="#F5F7FA" font-family="'Space Grotesk', sans-serif" font-size="14" font-weight="700">Guardian Talos</text>
+      <text x="974" y="48" fill="#9AA6B5" font-family="'Inter', sans-serif" font-size="11">Android safety app</text>
+      <text x="974" y="63" fill="#9AA6B5" font-family="'Inter', sans-serif" font-size="11">with Gemini AI</text>
+      <text x="974" y="96" fill="#38BDF8" font-family="'JetBrains Mono', monospace" font-size="10">Kotlin · Android</text>
+    </g>
+  </g>
+
+  <rect x="2" y="2" width="1196" height="216" rx="16" fill="none" stroke="#1E293B" stroke-width="1.4"/>
+</svg>
